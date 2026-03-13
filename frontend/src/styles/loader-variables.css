@@ -1,0 +1,34 @@
+:root {
+  --loader-bg: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+  --loader-primary: #2563eb;
+  --loader-secondary: #60a5fa;
+  --loader-accent: #14b8a6;
+  --loader-muted: #94a3b8;
+  --loader-core: #ffffff;
+}
+
+:root[data-theme='dark'] {
+  --loader-bg: #0a0e17;
+  --loader-primary: #2589ff;
+  --loader-secondary: #5aaaff;
+  --loader-accent: #00e0b8;
+  --loader-muted: #aabdd1;
+  --loader-core: #ffffff;
+}
+
+.loader-fade-leave-active {
+  transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+}
+
+.loader-fade-leave-to {
+  opacity: 0;
+  transform: scale(1.1);
+}
+
+.content-fade-enter-active {
+  transition: opacity 1.5s ease-out;
+}
+
+.content-fade-enter-from {
+  opacity: 0;
+}
